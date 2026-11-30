@@ -1,9 +1,9 @@
 # TRAEKT X
 
 **TWIN PINKS TRAEKT X** is a spatial complex oscillator for VCV Rack, built on
-the core idea of the original TRAEKT. A point travels along a generated
-three-dimensional figure, and its X, Y and Z coordinates become three
-waveforms with their own harmonic content at the same frequency. A second,
+the core idea of the original TRAEKT. A point called the carrier travels along
+a generated three-dimensional figure, and its X, Y and Z coordinates become
+three waveforms with their own harmonic content at the same frequency. A second,
 internal point runs along the same figure at a set frequency ratio, locked to
 the first, and modulates it: TM, FM, XM, EM or PM. Rotation turns the figure;
 Fold reshapes it. Every one of these has its own control on the panel.
@@ -14,7 +14,7 @@ Fold reshapes it. Every one of these has its own control on the panel.
 |---|---|
 | **MOD** | Modulation input. With nothing patched, the internal modulator selected by MOD AXES is used; a cable replaces it |
 | **DEPTH** | Modulation depth CV, 0–10 V; adds to the MOD DEPTH knob |
-| **SYNC** | A rising edge above 1 V restarts the point from the beginning of the figure |
+| **SYNC** | A rising edge above 1 V restarts the carrier from the beginning of the figure |
 | **FREQ** | Frequency CV, 1 V/oct |
 | **X** | X-coordinate output |
 | **Y** | Y-coordinate output |
@@ -64,11 +64,11 @@ Y and Z change at once. Fold is set by the knob only.
 **ROTATE** is a rotation speed multiplier, not an oscillator frequency. X, Y
 and Z are read along fixed axes, so as the figure turns, each bend falls onto
 them differently and the three waveforms shift against each other. At ×0 the
-figure stops and holds its angle; the point keeps running.
+figure stops and holds its angle; the carrier keeps running.
 
 ## Sync
 
-A rising edge above **1 V** at SYNC restarts the point from the beginning of
+A rising edge above **1 V** at SYNC restarts the carrier from the beginning of
 the figure. At LFO speeds, a clock pulse makes each loop start on the beat
 while the contour inside it runs free. At audio rates SYNC works as hard sync:
 the section of the figure between resets becomes the waveform.
@@ -84,14 +84,14 @@ internal modulator.
 | **FM** | Linear through-zero frequency modulation. At full depth, ±5 V produces a deviation of ±10 times the frequency. |
 | **XM** | Ring modulation by the rectified modulator, with the carrier removed. Depth crossfades from the plain signal to the full effect. |
 | **EM** | Even-harmonic modulation. Positive modulation strengthens the waveform’s even harmonics, negative weakens them, so the timbre swings at the rate of the modulator. Depth crossfades from the plain signal to the full effect. |
-| **PM** | Phase modulation. The modulator shifts the point’s position along the figure instead of its speed. At full depth, ±5 V moves the point ±1.5 laps. |
+| **PM** | Phase modulation. The modulator shifts the carrier’s position along the figure instead of its speed. At full depth, ±5 V moves the carrier ±1.5 laps. |
 
 MOD RATIO decides where the sidebands fall. Ratios that put them between the
 carrier’s harmonics give bell-like tones or a mechanical, industrial edge.
 
 ## Screen
 
-The screen shows the figure, its orientation and the moving point. It is not an
+The screen shows the figure, its orientation and the moving carrier. It is not an
 oscilloscope of the outputs.
 
 ## Menu (right-click)
